@@ -1,0 +1,212 @@
+/* =========================
+   RESET BÁSICO
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f5f5f5;
+}
+
+/* =========================
+   UTILITÁRIOS
+========================= */
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.container h1 {
+    color: #fff;
+}
+
+.section {
+    padding: 60px 0;
+}
+
+.section-alt {
+    background-color: #ffffff;
+}
+
+h1, h2, h3 {
+    margin-bottom: 20px;
+    color: #111;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.header {
+    background-color: #111;
+    color: #fff;
+    padding: 40px 0;
+    text-align: center;
+}
+
+.logo {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.tagline {
+    margin-bottom: 20px;
+    font-size: 1rem;
+    color: #ccc;
+}
+
+/* Navegação */
+.nav-list {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.nav-list a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+}
+
+.nav-list a:hover,
+.nav-list a:focus {
+    text-decoration: underline;
+}
+
+/* =========================
+   HABILIDADES
+========================= */
+
+.skills-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skills-list li {
+    background-color: #111;
+    color: #fff;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+}
+
+/* =========================
+   PROJETOS
+========================= */
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.project-card {
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+}
+
+.project-card img {
+    width: 100%;
+    height: auto;
+}
+
+.project-content {
+    padding: 20px;
+}
+
+.project-content a {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    color: #111;
+    font-weight: bold;
+}
+
+.project-content a:hover,
+.project-content a:focus {
+    text-decoration: underline;
+}
+
+/* =========================
+   CONTATO
+========================= */
+
+.contact-list {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.contact-list a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #111;
+}
+
+.contact-list a:hover,
+.contact-list a:focus {
+    text-decoration: underline;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+    background-color: #111;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.9rem;
+}
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+
+@media (max-width: 768px) {
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .nav-list {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .skills-list {
+        justify-content: center;
+    }
+
+    .contact-list {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
